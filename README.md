@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 100;
+    float b = 25.5;
+    char c = 'A';
+    char str[] = "Hello World";
+
+    printf("Integer Literal: %d\n", a);
+    printf("Float Literal: %.2f\n", b);
+    printf("Character Literal: %c\n", c);
+    printf("String Literal: %s\n", str);
+
+    return 0;
+}
+
 # Output:
+<img width="350" height="187" alt="image" src="https://github.com/user-attachments/assets/a9ee1d59-961b-4053-afee-4c7cec17c52a" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +77,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+
+#include <stdio.h>
+
+#define PI 3.14
+
+int main()
+{
+    const int MAX = 100;
+
+    printf("Macro Constant PI = %.2f\n", PI);
+    printf("Constant Variable MAX = %d\n", MAX);
+
+    return 0;
+}
+
 # Output:
+<img width="305" height="125" alt="Screenshot 2026-12-19 100745" src="https://github.com/user-attachments/assets/8ea7093d-9bc4-4e1f-ae7b-a1de2cfb8403" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +118,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 25.5;
+    double c = 123.456789;
+    char d = 'A';
+
+    printf("Integer value = %d\n", a);
+    printf("Float value = %.2f\n", b);
+    printf("Double value = %lf\n", c);
+    printf("Character value = %c\n", d);
+
+    return 0;
+}
+
 # Output:
+<img width="412" height="202" alt="image" src="https://github.com/user-attachments/assets/9f82d74e-d6aa-4b1b-b884-b4b67f960cf9" />
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +178,46 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder are not possible\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+    printf("NOT of first number = %d\n", ~a);
+    printf("NOT of second number = %d\n", ~b);
+
+    return 0;
+}
+
 # Output:
+<img width="295" height="52" alt="image" src="https://github.com/user-attachments/assets/8ff24ed6-f9ff-4b56-a54c-9d90792519df" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +262,32 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    printf("%s\n",
+        (ch >= '0' && ch <= '9') ? "Digit" :
+        (ch == 'a' || ch == 'e' || ch == 'i' ||
+         ch == 'o' || ch == 'u' || ch == 'A' ||
+         ch == 'E' || ch == 'I' || ch == 'O' ||
+         ch == 'U') ? "Vowel" :
+        ((ch >= 'a' && ch <= 'z') ||
+         (ch >= 'A' && ch <= 'Z')) ? "Consonant" :
+        "Special Symbol");
+
+    return 0;
+}
+
 # Output:
+<img width="265" height="50" alt="image" src="https://github.com/user-attachments/assets/74220329-68e1-451f-be9b-be855909a3a4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
